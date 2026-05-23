@@ -1,0 +1,334 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap');
+
+:root {
+  --bg-ivory: #f4efe6;
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-yellow: #facc15;
+  --color-lavender: #988cf6;
+  --color-grey: #4b5563;
+  --border-thick: 3px solid #000000;
+  --border-thin: 1px solid rgba(0, 0, 0, 0.15);
+  
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-heading: 'Syne', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-ivory);
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--color-black);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* --- Floating Pitch-Black Navbar --- */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: var(--color-black);
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  text-decoration: none;
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--color-white);
+  letter-spacing: -1px;
+}
+
+.nav-logo span {
+  color: var(--color-yellow);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 13px;
+  text-decoration: none;
+  color: #aaaaaa;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--color-white);
+}
+
+/* --- Project Main Wrapper --- */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 140px 40px 80px 40px;
+}
+
+.back-link {
+  text-decoration: none;
+  color: var(--color-black);
+  font-size: 13px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 32px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.2s ease;
+}
+
+.back-link span {
+  transition: transform 0.2s ease;
+}
+
+.back-link:hover {
+  color: var(--color-lavender);
+}
+
+.back-link:hover span {
+  transform: translateX(-4px);
+}
+
+.proj-hero {
+  margin-bottom: 60px;
+}
+
+.proj-tag {
+  display: inline-block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-lavender);
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.proj-title {
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 6vw, 68px);
+  font-weight: 800;
+  line-height: 0.95;
+  color: var(--color-black);
+  letter-spacing: -1.5px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.proj-desc {
+  font-size: 16px;
+  color: var(--color-grey);
+  max-width: 760px;
+  line-height: 1.7;
+}
+
+.proj-buttons {
+  margin-top: 32px;
+}
+
+.btn-live-preview {
+  text-decoration: none;
+  background-color: var(--color-yellow);
+  color: var(--color-black);
+  padding: 14px 28px;
+  border-radius: 4px;
+  font-weight: 800;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid var(--color-black);
+  box-shadow: 4px 4px 0px var(--color-black);
+  transition: all 0.2s ease;
+}
+
+.btn-live-preview:hover {
+  background-color: var(--color-white);
+  transform: translateY(-2px);
+  box-shadow: 6px 6px 0px var(--color-black);
+}
+
+/* Multi-screenshot layout system */
+.proj-multi-showcase {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  margin-top: 60px;
+}
+
+.proj-row {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.proj-row.reverse {
+  direction: rtl;
+}
+
+.proj-row.reverse > * {
+  direction: ltr;
+}
+
+.proj-details h2 {
+  font-family: var(--font-heading);
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--color-black);
+  margin-bottom: 16px;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+}
+
+.proj-details p {
+  color: var(--color-grey);
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.proj-features {
+  list-style: none;
+  margin-bottom: 24px;
+}
+
+.proj-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--color-black);
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.proj-features li::before {
+  content: '✓';
+  color: var(--color-yellow);
+  font-weight: 800;
+}
+
+.tech-section h4 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-grey);
+  margin-bottom: 12px;
+  font-weight: 800;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tech-tag {
+  background-color: var(--color-white);
+  border: 2px solid var(--color-black);
+  color: var(--color-black);
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 800;
+}
+
+/* Image screenshot container styling */
+.img-box {
+  background-color: var(--color-white);
+  border: var(--border-thick);
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  aspect-ratio: 4/3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.img-box:hover {
+  transform: scale(1.02);
+  box-shadow: 12px 12px 0px var(--color-black);
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Footer styling */
+footer {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+footer p {
+  color: #888888;
+}
+
+footer span {
+  color: var(--color-yellow);
+  font-weight: 800;
+}
+
+/* Fade-in animation */
+.fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 900px) {
+  main {
+    padding: 120px 24px 60px 24px;
+  }
+
+  .proj-row, .proj-row.reverse {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    direction: ltr;
+  }
+}

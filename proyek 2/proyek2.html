@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduNote Sharing App — Proyek 2 — Cleon Zen</title>
+  <link rel="stylesheet" href="proyek2.css">
+</head>
+<body>
+
+  <!-- Floating Pitch-Black Navbar -->
+  <header>
+    <nav class="navbar">
+      <a href="../index.html" class="nav-logo">
+        CLEON<span>.</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#projects">Portfolio</a></li>
+        <li><a href="../index.html#grades">Grades</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main class="fade-in-up">
+    <!-- Back to home link -->
+    <a href="../index.html" class="back-link">
+      <span>←</span> Kembali ke Home
+    </a>
+
+    <!-- Project Hero Section -->
+    <div class="proj-hero">
+      <span class="proj-tag">Project 02 — DOM Manipulation Logic</span>
+      <h1 class="proj-title">EduNote Sharing App</h1>
+      <p class="proj-desc">
+        Aplikasi web dinamis pengunggah dan penyimpan catatan pelajaran terstruktur berbasis data localStorage lokal di browser.
+      </p>
+    </div>
+
+    <!-- Details and Screenshot Split -->
+    <div class="proj-showcase">
+      <div class="proj-row">
+        <div class="proj-details">
+          <h2>Detail &amp; Alur Pemrograman</h2>
+          <p>
+            Proyek kedua ini merupakan eksplorasi JavaScript tingkat menengah, di mana saya mengeksplorasi manipulasi DOM terintegrasi dengan penanganan penyimpanan data lokal (state persistence).
+          </p>
+          <p>
+            Alur aplikasi berjalan dinamis: user dapat memasukkan judul catatan, memilih mapel, mengunggah file materi pelajaran, lalu mengeklik tombol Upload untuk merender ulang daftar catatan secara realtime.
+          </p>
+          
+          <ul class="proj-features">
+            <li><strong>DOM Manipulation:</strong> Menambahkan card list pelajaran dinamis secara langsung setelah upload berhasil dilakukan.</li>
+            <li><strong>localStorage State:</strong> Menyimpan data bertipe Array JSON ke dalam memory local browser agar catatan tidak hilang saat dimuat ulang.</li>
+            <li><strong>Live Search Filter:</strong> Fitur input oninput JavaScript yang melakukan pencocokan kata kunci pencarian secara instan.</li>
+          </ul>
+
+          <div class="tech-section">
+            <h4>Teknologi Utama</h4>
+            <div class="tech-tags">
+              <span class="tech-tag">HTML5 semantik</span>
+              <span class="tech-tag">CSS Flexbox Layout</span>
+              <span class="tech-tag">JavaScript LocalStorage</span>
+              <span class="tech-tag">FileReader API</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="img-box">
+          <img src="proyek2A.png" alt="Screenshot EduNote App">
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Cleon Zen. Siswa Kelas XIS2 — <span>Kolese Kanisius Jakarta</span>. All rights reserved.</p>
+  </footer>
+
+  <script src="proyek2.js"></script>
+</body>
+</html>
